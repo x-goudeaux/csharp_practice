@@ -12,3 +12,4 @@ C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\refin
 C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.pdb
 C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.genruntimeconfig.cache
 C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\ref\csharp_practice.dll
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.sourcelink.json
