@@ -1,0 +1,14 @@
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\bin\Debug\net10.0\csharp_practice.exe
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\bin\Debug\net10.0\csharp_practice.deps.json
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\bin\Debug\net10.0\csharp_practice.runtimeconfig.json
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\bin\Debug\net10.0\csharp_practice.dll
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\bin\Debug\net10.0\csharp_practice.pdb
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.AssemblyInfoInputs.cache
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.AssemblyInfo.cs
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.csproj.CoreCompileInputs.cache
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.dll
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\refint\csharp_practice.dll
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.pdb
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\csharp_practice.genruntimeconfig.cache
+C:\Users\Xxpli\OneDrive\Documents\GitHub\csharp_practice\obj\Debug\net10.0\ref\csharp_practice.dll
